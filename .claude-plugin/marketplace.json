@@ -1,0 +1,11 @@
+{
+  "name": "nanopm",
+  "owner": { "name": "NanoPM" },
+  "plugins": [
+    {
+      "name": "nanopm",
+      "source": "./plugins/nanopm",
+      "description": "Connects Claude Code to your NanoPM brain: the briefing is in context when a session starts, and Claude is asked what to record before it stops."
+    }
+  ]
+}

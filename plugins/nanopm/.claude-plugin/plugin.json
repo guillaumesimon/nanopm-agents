@@ -1,0 +1,38 @@
+{
+  "name": "nanopm",
+  "version": "0.5.1",
+  "description": "Connects Claude Code to your NanoPM brain: a short briefing of the product a folder is linked to is in context when a session starts, what is recorded about your first message comes with it, a release is recorded when Claude ships one, and Claude is asked what to record before it stops.",
+  "author": {
+    "name": "NanoPM",
+    "url": "https://nanopm.app"
+  },
+  "homepage": "https://nanopm.app",
+  "repository": "https://github.com/guillaumesimon/nanopm-agents",
+  "license": "MIT",
+  "keywords": [
+    "product-management",
+    "memory",
+    "mcp"
+  ],
+  "userConfig": {
+    "nanopm_token": {
+      "type": "string",
+      "title": "NanoPM agent token",
+      "description": "The token of the agent you connected in NanoPM (Settings, Agents, Connect an agent). It starts with nb_.",
+      "required": true,
+      "sensitive": true
+    },
+    "nanopm_url": {
+      "type": "string",
+      "title": "NanoPM address",
+      "description": "Leave the default unless you run your own NanoPM.",
+      "default": "https://nanopm.app"
+    },
+    "nanopm_first_message": {
+      "type": "string",
+      "title": "First message",
+      "description": "On by default: the first message of a session is sent to NanoPM to find what is recorded about it, and is kept nowhere. Set it to off to send nothing.",
+      "default": "on"
+    }
+  }
+}

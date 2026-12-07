@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "nanopm": {
+      "type": "http",
+      "url": "${user_config.nanopm_url}/api/mcp",
+      "headers": { "Authorization": "Bearer ${user_config.nanopm_token}" }
+    }
+  }
+}
