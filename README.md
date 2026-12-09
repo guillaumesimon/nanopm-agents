@@ -40,7 +40,7 @@ product=<the id of the product>
 You do not have to write it. The first time a session starts in a folder without one, Claude lists your products and asks which one the folder is about, or none, then writes the file. A folder inside a linked folder is linked too.
 
 - `product=none` marks a folder that is about no product. NanoPM stays silent there: no briefing, no reminder before Claude stops, no call.
-- The id belongs to your account. In a repository you share with other people, keep `.nanopm` out of version control.
+- The id works for every member of its workspace. Commit `.nanopm` only in a repository shared with members of that workspace; otherwise keep it out of version control.
 - To move a folder to another product, change the line or delete the file.
 
 A token made before version 0.2.0 is bound to one product and ignores the folder. In NanoPM, open Settings, then Agents, choose Reconnect and paste the new line.

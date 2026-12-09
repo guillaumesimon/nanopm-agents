@@ -1,6 +1,6 @@
 {
   "name": "nanopm",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "Connects Claude Code to your NanoPM brain: a short briefing of the product a folder is linked to is in context when a session starts, what is recorded about your first message comes with it, a release is recorded when Claude ships one, and Claude is asked what to record before it stops.",
   "author": {
     "name": "NanoPM",
